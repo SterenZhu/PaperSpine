@@ -11,9 +11,9 @@
   [string]$LegacyArchiveRoot = (Join-Path $env:USERPROFILE ".paperspine5\legacy-migrations")
 )
 $ErrorActionPreference = "Stop"
-$Version = "0.4.0-alpha.3-fork.1"
+$Version = "0.4.0-alpha.4-fork.1"
 $ManifestUrl = "https://raw.githubusercontent.com/SterenZhu/PaperSpine/main/website/downloads/manifest.json"
-$MirrorManifestUrl = "https://github.com/SterenZhu/PaperSpine/releases/download/v0.4.0-alpha.3-fork.1/manifest.json"
+$MirrorManifestUrl = "https://github.com/SterenZhu/PaperSpine/releases/download/v0.4.0-alpha.4-fork.1/manifest.json"
 
 # GitHub only speaks TLS 1.2 and newer. Windows PowerShell 5.1 on older Windows
 # builds still offers SSL3/TLS1.0 by default, and the handshake then dies with

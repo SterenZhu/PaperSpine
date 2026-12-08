@@ -30,7 +30,7 @@ DEFAULT_STABLE_CHANNEL = (
     "https://raw.githubusercontent.com/SterenZhu/PaperSpine/main/website/downloads/update-channel.json"
 )
 # Stage 5a: archive_url points to a fixed tag so users never pull in-flight main.
-DEFAULT_ARCHIVE_URL = "https://github.com/SterenZhu/PaperSpine/archive/refs/tags/v0.4.0-alpha.3-fork.1.zip"
+DEFAULT_ARCHIVE_URL = "https://github.com/SterenZhu/PaperSpine/archive/refs/tags/v0.4.0-alpha.4-fork.1.zip"
 CONFIG_HOME_ENV = "PAPERSPINE_CONFIG_HOME"
 VERSION_FILE = "paperspine_version.json"
 INSTALL_STATE_FILE = "install_state.json"

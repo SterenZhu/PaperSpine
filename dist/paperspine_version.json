@@ -3,6 +3,6 @@
   "channel": "main",
   "repository": "https://github.com/SterenZhu/PaperSpine",
   "manifest_url": "https://raw.githubusercontent.com/SterenZhu/PaperSpine/main/dist/paperspine_version.json",
-  "archive_url": "https://github.com/SterenZhu/PaperSpine/archive/refs/tags/v0.4.0-alpha.3-fork.1.zip",
-  "product_version": "0.4.0-alpha.3-fork.1"
+  "archive_url": "https://github.com/SterenZhu/PaperSpine/archive/refs/tags/v0.4.0-alpha.4-fork.1.zip",
+  "product_version": "0.4.0-alpha.4-fork.1"
 }

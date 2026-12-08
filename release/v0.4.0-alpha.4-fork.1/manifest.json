@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.2",
+  "product": "PaperSpine5",
+  "version": "0.4.0-alpha.4-fork.1",
+  "channel": "prerelease",
+  "build_id": "w7a-88a9dc582fd3955d4c9a",
+  "release_state": "published",
+  "published": true,
+  "repository": "https://github.com/SterenZhu/PaperSpine",
+  "tag": "v0.4.0-alpha.4-fork.1",
+  "release_url": "https://github.com/SterenZhu/PaperSpine/releases/tag/v0.4.0-alpha.4-fork.1",
+  "license": "MIT",
+  "artifacts": [
+    {
+      "kind": "suite",
+      "file": "paperspine5-suite-0.4.0-alpha.4-fork.1-windows-amd64.zip",
+      "bytes": 26473354,
+      "sha256": "26a33bb2c52db5ec7765157b65e38b83021e02eeb2fb12e6d35b9fb67300881e",
+      "download_url": "https://github.com/SterenZhu/PaperSpine/releases/download/v0.4.0-alpha.4-fork.1/paperspine5-suite-0.4.0-alpha.4-fork.1-windows-amd64.zip",
+      "description": "Windows x64 完整套件，包含 Claude Skill、工作台与多轮审稿修复。",
+      "install_command": "powershell -ExecutionPolicy Bypass -File .\\install.ps1 -Target claude-code",
+      "platform": "windows-amd64",
+      "build_id": "w7a-88a9dc582fd3955d4c9a"
+    }
+  ],
+  "release_assets": {
+    "manifest_url": "https://github.com/SterenZhu/PaperSpine/releases/download/v0.4.0-alpha.4-fork.1/manifest.json",
+    "checksums_url": "https://github.com/SterenZhu/PaperSpine/releases/download/v0.4.0-alpha.4-fork.1/checksums.sha256",
+    "installer_url": "https://github.com/SterenZhu/PaperSpine/releases/download/v0.4.0-alpha.4-fork.1/install.ps1",
+    "installer_bytes": 12471,
+    "installer_sha256": "02315daf30755de39003520904b4ee86eb783d1154ea571316a36e19656c9cb1"
+  },
+  "installation": {
+    "canonical_skill": "paper-spine",
+    "known_legacy_names": [
+      "PaperSpine",
+      "PaperSpineV2",
+      "paperFig",
+      "paperspine5-workspace",
+      "paper-spine-research",
+      "paper-spine-citation",
+      "paper-spine-rewrite",
+      "paper-spine-build",
+      "paper-spine-latex",
+      "paper-spine-audit",
+      "paper-spine-translate",
+      "paper-spine-humanize",
+      "paper-spine-update"
+    ],
+    "legacy_action": "archive_to_user_paperspine5_backups",
+    "task_data_preserved": true,
+    "unknown_paths": "never_guess_or_delete"
+  },
+  "limitations": [
+    "This fork release supports Windows x64 only.",
+    "No independent cryptographic signature."
+  ],
+  "update": {
+    "check_command": "python scripts/paperspine_update.py --preflight --check-only",
+    "apply_command": "python scripts/paperspine_update.py --preflight --yes",
+    "policy": "Follow fork releases; retain task data and explicit opt-out.",
+    "channel_url": "https://raw.githubusercontent.com/SterenZhu/PaperSpine/main/website/downloads/update-channel.json"
+  }
+}

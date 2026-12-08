@@ -4,7 +4,7 @@ set -eu
 VERSION="0.4.0-alpha.3"
 MANIFEST_PATH=""
 MANIFEST_URL="https://raw.githubusercontent.com/SterenZhu/PaperSpine/main/website/downloads/manifest.json"
-MIRROR_MANIFEST_URL="https://github.com/SterenZhu/PaperSpine/releases/download/v0.4.0-alpha.3-fork.1/manifest.json"
+MIRROR_MANIFEST_URL="https://github.com/SterenZhu/PaperSpine/releases/download/v0.4.0-alpha.4-fork.1/manifest.json"
 TARGET="codex"
 CLEAN_LEGACY=0
 CHECK_ONLY=0

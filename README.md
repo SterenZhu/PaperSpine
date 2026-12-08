@@ -6,7 +6,7 @@
 
 [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md) · [Português](README.pt.md)
 
-[上游产品介绍](https://wubing2023.github.io/PaperSpine/v5/) · [GitHub Release](https://github.com/SterenZhu/PaperSpine/releases/tag/v0.4.0-alpha.3-fork.1)
+[上游产品介绍](https://wubing2023.github.io/PaperSpine/v5/) · [GitHub Release](https://github.com/SterenZhu/PaperSpine/releases/tag/v0.4.0-alpha.4-fork.1)
 
 **PaperSpine5：从零开始，快速完成一篇图文完整的论文。**
 
@@ -29,9 +29,11 @@ PaperSpine5 是一个覆盖论文全流程的 AI Skill。你提供研究方向�
 [工作流说明](src/skill/references/product-v1-workflow.md#external-writing-directories-and-one-command-checkpoints)。
 每个实际工作段完成、恢复会话和最终回复前，Claude 应按 Skill 要求同步成果与进度。
 
+本版合入上游 V5 的[多轮审稿修复](https://github.com/WUBING2023/PaperSpine/releases/tag/v0.4.0-alpha.4)。同名意见可按审稿轮次分别关闭，历史解决记录按原顺序回放。
+
 ### 自用版本与后续更新
 
-当前修复套件版本为 `v0.4.0-alpha.3-fork.1`。安装器、下载清单和本机默认更新渠道
+当前修复套件版本为 `v0.4.0-alpha.4-fork.1`。安装器、下载清单和本机默认更新渠道
 均指向本 fork 的 GitHub Release。本机收到的是本 fork 已发布的完整套件。
 
 #### 自己修改 fork
@@ -64,7 +66,7 @@ PaperSpine5 是一个覆盖论文全流程的 AI Skill。你提供研究方向�
 ## 下载
 
 本 fork 当前发布 Windows x64 完整套件，包含 Claude Skill、Web 核心与运行时。
-从 [GitHub Release](https://github.com/SterenZhu/PaperSpine/releases/tag/v0.4.0-alpha.3-fork.1)
+从 [GitHub Release](https://github.com/SterenZhu/PaperSpine/releases/tag/v0.4.0-alpha.4-fork.1)
 下载 `install.ps1`；安装器会下载套件并校验大小、SHA-256、内部完整性与首次启动。
 
 ## 安装与旧版本迁移
